@@ -35,3 +35,21 @@ SHA-256 is:
 
 Published versions are immutable and tagged (`v1`). A changed file gets a
 new name and tag (`quran_uthmani_v2.json`, `v2`) and a matching app update.
+
+## Tafsir
+
+`tafsir_muyassar_v1.json` — At-Tafsir Al-Muyassar, issued by the King Fahd
+Complex for Printing the Holy Quran (Madinah), taken from QuranEnc.com
+(`arabic_moyassar`, version **V1.0.1**) without any modification, addition
+or deletion, as QuranEnc's terms require. Source:
+https://quranenc.com/en/browse/arabic_moyassar — tag `tafsir-v1`.
+
+SHA-256:
+
+```
+25246f33406795c253b883cc1e2e1e01836348345e015299a9554ddf60313812
+```
+
+Format: `{"version": "V1.0.1", ..., "tafsir": [[surah, ayah, "text"], ...]}`.
+When QuranEnc publishes a new version, publish it as a new file/tag and
+update the app.
